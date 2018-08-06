@@ -16,4 +16,7 @@ Please make sure you have the correct access rights
 and the repository exists.
 ```
 This is solved by using `ssh-add`
+```
+ssh-add .ssh/id_rsa
+```
 Test with `ssh -T git@github.com`
