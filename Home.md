@@ -4,8 +4,12 @@ Welcome to the devops-intro-project wiki!
 ```
 $ vagrant scp local_file_path_in_HostOS [vm_name]:remote_file_path_in_GuestOS
 ```
-
 The SSH session can be terminated with CTRL+D.
+
+use this to clean up
+```
+vagrant global-status --prune
+```
 
 # github ssh problem: solution
 eval `ssh-agent -s`
