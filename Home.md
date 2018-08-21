@@ -12,5 +12,7 @@ vagrant global-status --prune
 ```
 
 # github ssh problem: solution
+```
 eval `ssh-agent -s`
 ssh-add
+```
