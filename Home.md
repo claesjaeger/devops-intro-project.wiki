@@ -14,5 +14,5 @@ vagrant global-status --prune
 # github ssh problem: solution
 ```
 eval `ssh-agent -s`
-ssh-add [id_rsa]
+ssh-add .ssh/[id_rsa]
 ```
